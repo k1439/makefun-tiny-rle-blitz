@@ -1,0 +1,3 @@
+[![make.fun](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e.svg)](https://make.fun)
+[![rank](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/k1439/makefun-tiny-rle-blitz/rank.svg)](https://make.fun)
+[![reward](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/k1439/makefun-tiny-rle-blitz/reward.svg)](https://make.fun)
